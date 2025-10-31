@@ -1,7 +1,5 @@
 def num(num):
     print(num, end="")
-
-
 num(8)
 num(8)
 num(0)
